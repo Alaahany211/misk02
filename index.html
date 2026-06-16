@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link rel="icon" type="image/png" href="img/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="img/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="img/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="img/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="img/favicon/site.webmanifest" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Misk_Men</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,100..900;1,100..900&family=Open+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/men.css">
+</head>
+<body>
+    <div class="scroller"></div>
+<header>
+    <div class="container">
+        <div class="burger-countiner">
+            <div class="burger-icon"><i class="fa-solid fa-bars"></i></div>
+        </div>
+        <ul>
+            <li><a href="#">الرئيسية</a></li>
+            <li><a href="#men">رجالي</a></li>
+            <li><a href="#women">حريمي</a></li>
+            <li><a href="#unisex">يونيسكس</a></li>
+            <li><a href="#custom">طلب خاص</a></li>
+            <li><a href="#footer">تواصل</a></li>
+        </ul>
+        <div class="logo"><img src="img/logo.png" alt=""></div>
+    </div>
+</header>
+
+<!-- زر السلة العائم -->
+<div class="floating-cart" id="floatingCartBtn">
+    <img src="img/shopping-cart.png" class="fas fa-shopping-bag"></img>
+    <span class="cart-count" id="cartCount">0</span>
+</div>
+
+<main>
+    <section id="men" class="section"><div class="section-name"></div><div class="container products-grid" id="menProducts"></div></section>
+</main>
+
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header"><h3><i class="fas fa-shopping-cart"></i> سلة التسوق</h3><button class="close-cart" id="closeCartBtn"><i class="fas fa-times"></i></button></div>
+    <div class="cart-items" id="cartItemsList"><div class="empty-cart">🛒 السلة فارغة</div></div>
+    <div class="cart-total">
+        <div class="total-line"><span>المجموع الكلي:</span><span id="cartTotalPrice">0 جنيه</span></div>
+        <button class="btn-checkout" id="checkoutWhatsappBtn"><i class="fab fa-whatsapp"></i> إتمام البيع</button>
+    </div>
+</div>
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <img src="img/logo.png">
+                    <p><i class="fas fa-phone-alt"></i> <a  href="tel:+201127811100">01127811100</a></p>
+                    <p><i class="fas fa-envelope"></i> <a target="_blank" href="mailto:miskperfumeshop@gmail.com">miskperfumeshop@gmail.com</a></p>
+                    
+                </div>
+                <div class="footer-social">
+                    <h4>تابعنا علي جميع المنصات</h4>
+                    <div class="social-icons">
+                        <a target="_blank" href="https://www.facebook.com/profile.php?id=61551242192728&mibextid=ZbWKwL"><i class="fab fa-facebook-f"></i></a>
+                        <a target="_blank"  href="https://www.instagram.com/misk7215?igsh=MW80c2lnaGczbmo4OA=="><i class="fab fa-instagram"></i></a>
+                        <a target="_blank"  href="https://wa.me/+966535333417?text=مرحباً، أريد الاستفسار عن..."><i class="fab fa-whatsapp"></i></a>
+                        <a target="_blank"  href="https://www.tiktok.com/@misk_perfumes?_t=ZS-8uJuTb90Wca&_r=1"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                    <p>
+                        نحن لا نبيع عطورًا فقط، بل نقدم تجربة من الأناقة والتميز تدوم مع كل نفحة خبره اكثر من 5 سنوات.
+                    </p>
+                </div>
+            </div>
+            <div class="copyright">© 2026 Misk Perfumes. جميع الحقوق محفوظة.</div>
+        </div>
+    </footer>
+<a target="_blank" title="Contact Us On WhatsApp" href="https://wa.me/+966535333417?text=مرحباً، أريد الاستفسار عن..." target="_blank">
+    <i class="fa-brands fa-whatsapp fa-whatsapp-main"></i>
+</a>
+<script src="javascript/cart-manager.js"></script>
+<script src="javascript/men.js"></script>
+
+</body>
+</html>
